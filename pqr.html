@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAF9F6">
+  <title>Peticiones, quejas y reclamos | GoField</title>
+  <meta name="description" content="Prepara un borrador de tu consulta, petición, queja o reclamo sobre GoField.">
+  <link rel="icon" href="assets/gofield-symbol.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body class="interior-page" id="inicio">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <svg class="icon-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M4 12h15m-6-6 6 6-6 6"/>
+    </symbol>
+    <symbol id="i-up" viewBox="0 0 24 24">
+      <path d="M12 20V5m-6 6 6-6 6 6"/>
+    </symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24">
+      <path d="M4 6h16M4 12h16M4 18h16"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="m6 6 12 12M18 6 6 18"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="GoField, inicio">
+        <img src="assets/gofield-symbol.svg" alt="" width="36" height="36">
+        <span>GoField</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-controls="menu-principal" aria-expanded="false" hidden>
+        <svg class="icon menu-icon" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon close-icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+      <nav class="main-nav" id="menu-principal" aria-label="Navegación principal">
+        <details class="nav-group" name="menu-superior">
+          <summary>Inicio</summary>
+          <ul class="nav-submenu">
+            <li><a href="index.html">Portada</a></li>
+            <li><a href="index.html#jugadores">Jugadores</a></li>
+            <li><a href="index.html#duenos">Dueños de canchas</a></li>
+            <li><a href="index.html#preguntas">Preguntas frecuentes</a></li>
+            <li><a href="index.html#cobertura">Cobertura</a></li>
+          </ul>
+        </details>
+        <details class="nav-group" name="menu-superior">
+          <summary>Quiénes somos</summary>
+          <ul class="nav-submenu">
+            <li><a href="quienes-somos.html">Presentación</a></li>
+            <li><a href="quienes-somos.html#historia">Historia</a></li>
+            <li><a href="quienes-somos.html#equipo">Equipo</a></li>
+          </ul>
+        </details>
+        <a href="canchas.html">Canchas</a>
+        <details class="nav-group" name="menu-superior">
+          <summary>Ayuda</summary>
+          <ul class="nav-submenu">
+            <li><a href="ayuda.html">Centro de ayuda</a></li>
+            <li><a href="ayuda.html#ayuda-reservas">Reservas y pagos</a></li>
+            <li><a href="ayuda.html#ayuda-propietarios">Publicación y administración</a></li>
+            <li><a href="ayuda.html#contacto">Contacto y soporte</a></li>
+            <li><a href="ayuda.html#descarga">Descargar GoField</a></li>
+          </ul>
+        </details>
+        <a href="pqr.html" aria-current="page">PQR</a>
+        <details class="nav-group" name="menu-superior">
+          <summary>Legal</summary>
+          <ul class="nav-submenu">
+            <li><a href="legal.html">Información legal</a></li>
+            <li><a href="legal.html#privacidad">Privacidad</a></li>
+            <li><a href="legal.html#terminos">Términos de uso</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="pqr" id="pqr" tabindex="-1" aria-labelledby="pqr-titulo">
+      <div class="wrap info-grid" data-entrance>
+        <div>
+          <h1 id="pqr-titulo">Peticiones, quejas y reclamos (PQR)</h1>
+          <p class="section-intro">Si tienes una pregunta, petición, queja o reclamo sobre GoField, puedes preparar un borrador para copiar.</p>
+          <p class="pending pqr-pending">[PENDIENTE: canal de recepción de PQR.]</p>
+        </div>
+        <form class="pqr-form" id="pqr-form" method="post" aria-labelledby="pqr-titulo">
+          <fieldset aria-label="Datos de la solicitud" disabled>
+            <label for="pqr-tipo">Tipo de solicitud</label>
+            <select id="pqr-tipo" name="tipo" required>
+              <option value="">Elige una opción</option>
+              <option>Pregunta</option>
+              <option>Petición</option>
+              <option>Queja</option>
+              <option>Reclamo</option>
+              <option>Sugerencia</option>
+            </select>
+            <label for="pqr-correo">Correo <span>(opcional)</span></label>
+            <input type="email" id="pqr-correo" name="correo" autocomplete="email" maxlength="254">
+            <label for="pqr-asunto">Asunto</label>
+            <input type="text" id="pqr-asunto" name="asunto" maxlength="100" required>
+            <label for="pqr-mensaje">Mensaje</label>
+            <textarea id="pqr-mensaje" name="mensaje" rows="4" maxlength="3000" required></textarea>
+            <button class="button button-primary" type="submit">Preparar borrador <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </fieldset>
+          <div class="pqr-draft" hidden>
+            <label for="pqr-borrador">Borrador listo para copiar</label>
+            <textarea id="pqr-borrador" rows="7" readonly></textarea>
+          </div>
+          <noscript><p class="pending">Activa JavaScript para preparar el borrador.</p></noscript>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="index.html" aria-label="GoField, inicio">
+        <img src="assets/gofield-symbol.svg" alt="" width="36" height="36" loading="lazy" decoding="async">
+        <span>GoField</span>
+      </a>
+      <p>GoField · Fusagasugá, Cundinamarca</p>
+      <nav aria-label="Enlaces del pie de página">
+        <ul class="footer-links">
+          <li><a href="quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="pqr.html" aria-current="page">PQR</a></li>
+          <li><a href="legal.html#privacidad">Privacidad</a></li>
+          <li><a href="legal.html#terminos">Términos de uso</a></li>
+        </ul>
+      </nav>
+    </div>
+    <a class="back-top" href="#inicio" aria-label="Volver arriba" hidden><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+  </footer>
+</body>
+</html>
